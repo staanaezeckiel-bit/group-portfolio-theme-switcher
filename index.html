@@ -60,38 +60,52 @@
         </div>
       </section>
 
-<section id="group-projects" class="section">
-  <div class="section-heading">
-    <h2>Our Project Showcase</h2>
-    <p class="section-intro">
-      Explore the collaborative project created by Group 8.
-    </p>
-  </div>
 
-  <div class="featured-project">
-
-    <div class="project-details">
-      <span class="project-category">GROUP 8 · PRESENTATION</span>
-      <h3>The Evolution of Computing</h3>
-      <p class="project-subtitle">
-        From Calculation Tools to AI Computing
-      </p>
+<section id="presentation-showcase" class="section">
+    <div class="section-heading">
+        <span class="eyebrow">OUR GROUP PROJECT</span>
+        <h2>The Evolution of Computing</h2>
+        <p>From Calculation Tools to AI Computing</p>
     </div>
-
-
-
-<div class="project-preview">
-    <iframe
-        src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fstaanaeckiel-bit.github.io%2Fgroup-portfolio-theme-switcher%2Fprojects%2Fevolution-of-computing.pptx"
-        width="100%"
-        height="100%"
-        frameborder="0"
-        allowfullscreen>
-    </iframe>
-</div>
-
-
+    <div class="presentation-container">
+        <div class="presentation-topbar">
+            <div class="presentation-info">
+                <span class="presentation-dot"></span>
+                <span>GROUP 8 PRESENTATION</span>
+            </div>
+            <button id="fullscreen-btn" class="fullscreen-btn">
+                ⛶ Fullscreen
+            </button>
+        </div>
+        <div class="presentation-screen" id="presentation-screen">
+            <button class="slide-arrow prev-slide"
+                id="prev-slide" aria-label="Previous slide">
+                &#10094;
+            </button>
+            <img
+                id="current-slide"
+                src="images/presentation/1.jpg"
+                alt="Presentation slide 1"
+            >
+            <button class="slide-arrow next-slide"
+                id="next-slide" aria-label="Next slide">
+                &#10095;
+            </button>
+        </div>
+        <div class="presentation-controls">
+            <div class="slide-progress">
+                <div id="slide-progress-bar"></div>
+            </div>
+            <div class="slide-control-info">
+                <span id="slide-counter">01 / 14</span>
+                <span>THE EVOLUTION OF COMPUTING</span>
+            </div>
+            <div class="slide-thumbnails" id="slide-thumbnails">
+            </div>
+        </div>
+    </div>
 </section>
+
 
 
       <section class="section" aria-labelledby="explore-title">
@@ -110,5 +124,6 @@
       <p>Our Group Portfolio · A collaborative student project</p>
     </footer>
   </div>
+  <script src="presentation.js"></script>
 </body>
 </html>
