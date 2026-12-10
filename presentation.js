@@ -79,13 +79,4 @@ document.addEventListener("keydown", (event) => {
     }
 });
 
-
-document.getElementById("fullscreen-btn").addEventListener("click", async () => {
-    if (!document.fullscreenElement) {
-        await presentation.requestFullscreen();
-    } else {
-        await document.exitFullscreen();
-    }
-});
-
 showSlide(1);
