@@ -1,4 +1,3 @@
-/* Cleaned stylesheet: duplicate rules removed; layout, themes, and components preserved. */
 
 :root {
             color-scheme: light dark;
@@ -993,4 +992,18 @@ body[data-profile-theme="blue-gray"] {
     .slide-control-info {
         font-size: 10px;
     }
+}
+.profile-contact .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 520px;
+}
+
+.profile-contact .contact-item a {
+    color: var(--accent);
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.profile-contact .contact-item a:hover {
+    text-decoration: underline;
 }
